@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery - Asignación Automática</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Panel de Gestión de Delivery</h1>
+        
+        <div class="card">
+            <h2>Vista del Restaurante</h2>
+            <p><strong>Pedido N°:</strong> <span id="txt-id-pedido">101</span></p>
+            <p><strong>Comercio:</strong> Pizzería Central</p>
+            <p><strong>Estado del Pedido:</strong> <span id="txt-estado-pedido" class="badge active">Asignar pedido</span></p>
+            
+            <button id="btn-asignar" class="btn btn-primary">Asignar pedido</button>
+        </div>
+
+        <div id="feedback" class="feedback-msg"></div>
+
+        <div id="panel-repartidor" class="card delivery-panel" style="display: none;">
+            <h2>Vista del Repartidor Asignado</h2>
+            <p>¡Tienes un nuevo viaje entrante!</p>
+            <p><strong>Repartidor:</strong> <span id="txt-nombre-repartidor">-</span></p>
+            <p><strong>Distancia al origen:</strong> <span id="txt-distancia-repartidor">-</span> km</p>
+            
+            <div class="actions-repartidor">
+                <button id="btn-aceptar" class="btn btn-success">Aceptar Pedido</button>
+                <button id="btn-rechazar" class="btn btn-danger">Rechazar Pedido</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
